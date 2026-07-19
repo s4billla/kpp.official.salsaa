@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28PX 60PX;
+    font-family: "myfont", gentle_hearts;
+    animation: rubberBand 1.5s ease-in-out;
+
+
+            /*background-image: radial-gradient(circle, #f16ec4dd, #f5097f);*/
+
+
+}
+
+nav h2 {
+    color: bisque;
+    font-size: 45px
+    animation: intro 1.5s ease;
+}
+
+@keyframes intro {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+nav h2 {
+    color: bisque;
+    font-size: 30px;
+    animation: slideIn 1.2s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+nav h2:hover {
+    transform: scale(1.1);
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li {
+    color: #f6bae4;
+    animation: slideMenu 1s ease-out;
+}
+
+@keyframes slideMenu {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+nav a {
+    color: bisque;
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+
+.logo img {
+    width: 40px;   
+    height: 40px;
+    animation: slideIn 1.5s ease-out;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    color:#fcd5e7d4;
+    font-family: "myfont", rustic_delight;
+    font-size:60px;
+#fa7ac1dd, #f12a91;
+text-shadow: #f6bae4;
+}
+
+
+.hero h1 {
+    margin-bottom: 10px;
+    letter-spacing: 5px;
+    -webkit-text-stroke: 2px rgba(246, 226, 201, 0.575);
+    animation: fadeIn 1.5s ease-in-out;}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+.button {
+    text-decoration: none;
+    background:#f71c86d4;
+    color: rgb(253, 252, 253);
+    font-weight: bold;
+    font-family:sans-serif;
+    padding: 2px 6px;
+    border: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.button:hover {
+    color: #f71c86d4;
+    background-color: white;
+    box-shadow: 0px 0px 10px #f71c86d4, 0px 0px 10px #f71c86d4, 0px 0px 10px #f71c86d4;
+}
+.container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 20px;
+    color: #f4157d;
+    font-size: small;
+    padding: 20px 56px;
+        -webkit-text-stroke: 0.1px #faf9f9
+
+}
+
+.container p {
+    margin: 20px
+    font-family:sans-serif
+    font-size: 18px;
+}
+
+.card {
+    width: 350px;          
+    padding: 40px;        
+    border: 2px solid #fbd9b848;
+    background: #fbd9b847;
+    border-radius: 15px;
+    text-align: center;
+    margin: 15px;
+        transition: box-shadow 4s case ease-in-out, transform 2s case in-out;
+
+}
+
+.card p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: white;
+    font-weight: 2;
+     transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.08);
+}
+
+.card h2{
+    font-size: 35px;
+    margin-bottom: 15px; 
+}
+
+.card img  {
+    width: 180px;       
+    height: 180px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    transition: transform 1s ease;
+}
+
+.card img:hover {
+    transform: rotateY(180deg) scale(1.1);
+}
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: white;;
+        background-image: radial-gradient(circle, #f16ec4dd, #f5097f);
+
+}
+
+.footer a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: underline;
+    font-family:sans-serif;
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.about {
+    text-align: center;
+    color: #edcf7380;
+    font-family:cursive;
+    font-size:30px;
+    -webkit-text-stroke: 0.5px #faf7f5;
+    animation: welcomePop 1.5s ease-out;
+}
+
+@keyframes welcomePop {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.line {
+    border-top: 10px solid #ffaae5;
+    margin: 10px 0;
+        background-image: radial-gradient(circle,  #f6bae4,  #f6bae4);
+
+}
+
+body {
+    background-image: radial-gradient(circle, #f16ec4dd, #f5097f);
+}
